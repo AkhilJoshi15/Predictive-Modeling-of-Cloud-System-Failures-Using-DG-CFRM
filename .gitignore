@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv/
+data/raw/
+data/processed/
+experiments/results/
+.DS_Store
